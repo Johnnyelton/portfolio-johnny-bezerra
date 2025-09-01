@@ -1,0 +1,9 @@
+# SOIDE
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+# Buildoutput
+dist
+build
+*.log
